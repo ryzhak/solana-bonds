@@ -2,6 +2,36 @@ use anchor_lang::prelude::*;
 
 #[error_code]
 pub enum ErrorCode {
-    #[msg("Custom error message")]
-    CustomError,
+    #[msg("InvalidSigner")]
+    InvalidSigner,
+
+    #[msg("ProgramAccountsMismatch")]
+    ProgramAccountsMismatch,
+
+    #[msg("InvalidReceiptTokenSupply")]
+    InvalidReceiptTokenSupply,
+
+    #[msg("InvalidReceiptTokenMintAuthority")]
+    InvalidReceiptTokenMintAuthority,
+
+    #[msg("InvalidReceiptTokenFreezeAuthority")]
+    InvalidReceiptTokenFreezeAuthority,
+
+    #[msg("InvalidReceiptTokenSetup")]
+    InvalidReceiptTokenSetup,
+
+    #[msg("InvalidReceiptTokenDecimals")]
+    InvalidReceiptTokenDecimals,
+
+    #[msg("ZeroDivision")]
+    ZeroDivision,
+
+    #[msg("MathOverflow")]
+    MathOverflow,
+
+    #[msg("MissingAccounts")]
+    MissingAccounts,
+
+    #[msg("AmountTooLow")]
+    AmountTooLow,
 }
