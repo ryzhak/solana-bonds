@@ -16,6 +16,6 @@ pub mod solana_bonds {
     use super::*;
 
     pub fn initialize(ctx: Context<Initialize>) -> Result<()> {
-        initialize::handler(ctx)
+        instructions::initialize(ctx)
     }
 }
